@@ -1,0 +1,23 @@
+{
+  "name": "bromley-marine-designs-website",
+  "version": "1.0.0",
+  "description": "Bromley Marine Designs — Nemesis 2200 website with Vercel Web Analytics",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ninadewaal/bromleymarinedesigns-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ninadewaal/bromleymarinedesigns-website/issues"
+  },
+  "homepage": "https://github.com/ninadewaal/bromleymarinedesigns-website#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
